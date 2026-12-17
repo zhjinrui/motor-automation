@@ -1,0 +1,48 @@
+# 虚拟环境（体积大、可重建，绝不提交）
+.venv/
+venv/
+env/
+
+# 工具链本体（CPython 安装目录，可重装）
+tools/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 日志与临时输出
+logs/
+*.log
+*.tmp
+
+# Ansys 自带示例工程副本（版权归 Ansys，且体积大，不提交）
+projects/01_electric_machines/
+
+# 仿真结果与中间文件（体积大，用示例数据代替）
+*.aedtresults/
+*.aedt.lock
+*.aedt.auto
+*.mxwlresults/
+*.asol
+*.mor
+results/
+output/
+
+# 编辑器
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 敏感信息（如果有）
+*.license
+*_secret.*
+.env

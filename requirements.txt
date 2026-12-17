@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------
+# F:\ITEM  Python 3.11 环境依赖清单
+# 安装:  .\scripts\activate.ps1  然后  pip install -r requirements.txt
+# 镜像:  清华 TUNA (已写入 .venv\pip.ini)
+# ---------------------------------------------------------------
+
+# ===== Ansys 官方 Python 接口 =====
+# pip 包名叫 pyaedt，但 1.10 起模块路径是 ansys.aedt.core：
+#     from ansys.aedt.core import Desktop, Maxwell2d, Maxwell3d
+pyaedt                      # Maxwell / AEDT 自动化 (2024 R2)
+ansys-mechanical-core       # ANSYS Mechanical 自动化
+ansys-mapdl-core            # MAPDL 求解器自动化
+ansys-motorcad-core         # Motor-CAD 自动化 (2023.1)
+ansys-optislang-core        # optiSLang 优化流程
+
+# ===== SolidWorks COM 自动化 =====
+pywin32
+
+# ===== 数据处理与绘图 =====
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+pyyaml
+tqdm
+
+# ===== 优化与代理模型 =====
+pymoo                       # NSGA-II 多目标优化
+smt                         # 代理模型工具箱 (Kriging/GP)
+scikit-learn                # 高斯过程回归
+
+# ===== 界面 =====
+streamlit                   # 快速做本地工具界面
+
+# ===== 开发工具 =====
+pytest
+ruff
+ipython

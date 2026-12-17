@@ -1,0 +1,42 @@
+{
+  "_comment": "F:\\ITEM 环境路径配置。软件路径变更时只改这里。",
+
+  "python": {
+    "base_interpreter": "F:\\ITEM\\tools\\python\\python.exe",
+    "venv": "F:\\ITEM\\.venv"
+  },
+
+  "ansys": {
+    "aedt_2024r2": {
+      "version": "2024.2",
+      "exe": "D:\\Program Files\\AnsysEM\\v242\\Win64\\ansysedt.exe",
+      "root": "D:\\Program Files\\AnsysEM\\v242\\Win64",
+      "_note_root": "ANSYSEM_ROOT242 必须指向含 ansysedt.exe 的 Win64 层"
+    },
+    "ansys_2025r2": {
+      "root": "D:\\ANSYS Inc\\v252",
+      "workbench": "D:\\ANSYS Inc\\v252\\Framework\\bin\\Win64\\runwb2.exe",
+      "mechanical": "D:\\ANSYS Inc\\v252\\aisol\\bin\\winx64\\AnsysWBU.exe",
+      "mapdl": "D:\\ANSYS Inc\\v252\\ansys\\bin\\winx64\\MAPDL.exe",
+      "optislang": "D:\\ANSYS Inc\\v252\\optiSLang\\optislang.exe"
+    },
+    "license_server": "1055@localhost"
+  },
+
+  "motorcad": {
+    "version": "2023.1.1",
+    "exe": "D:\\Ansys_Motor-CAD\\2023_1_1\\Motor-CAD_2023_1_1.exe",
+    "root": "D:\\Ansys_Motor-CAD\\2023_1_1",
+    "bundled_python": "D:\\Ansys_Motor-CAD\\2023_1_1\\Python\\Python\\python.exe"
+  },
+
+  "solidworks": {
+    "version": "2026 SP0",
+    "exe": "D:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\SLDWORKS.exe",
+    "typelib": "D:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\sldworks.tlb"
+  },
+
+  "resources": "F:\\Resources",
+  "projects": "F:\\ITEM\\projects",
+  "logs": "F:\\ITEM\\logs"
+}
