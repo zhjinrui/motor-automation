@@ -107,7 +107,7 @@ check("ANSYS Workbench 2025R2", _exists(cfg["ansys"]["ansys_2025r2"]["workbench"
 check("ANSYS Mechanical 2025R2", _exists(cfg["ansys"]["ansys_2025r2"]["mechanical"]))
 check("ANSYS MAPDL 2025R2", _exists(cfg["ansys"]["ansys_2025r2"]["mapdl"]))
 check("optiSLang 2025R2", _exists(cfg["ansys"]["ansys_2025r2"]["optislang"]))
-check("Motor-CAD 2023.1", _exists(cfg["motorcad"]["exe"]))
+check(f"Motor-CAD {cfg['motorcad']['version']}", _exists(cfg["motorcad"]["exe"]))
 check("SolidWorks 2026", _exists(cfg["solidworks"]["exe"]))
 check("SolidWorks COM 类型库", _exists(cfg["solidworks"]["typelib"]))
 check("学习素材目录", _exists(cfg["resources"]))

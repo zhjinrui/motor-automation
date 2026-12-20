@@ -24,10 +24,10 @@
   },
 
   "motorcad": {
-    "version": "2023.1.1",
-    "exe": "D:\\Ansys_Motor-CAD\\2023_1_1\\Motor-CAD_2023_1_1.exe",
-    "root": "D:\\Ansys_Motor-CAD\\2023_1_1",
-    "bundled_python": "D:\\Ansys_Motor-CAD\\2023_1_1\\Python\\Python\\python.exe"
+    "version": "2025.1.1",
+    "exe": "D:\\Ansys_Motor-CAD\\2025_1_1\\Motor-CAD_2025_1_1.exe",
+    "root": "D:\\Ansys_Motor-CAD\\2025_1_1",
+    "bundled_python": "D:\\Ansys_Motor-CAD\\2025_1_1\\Python\\Python\\python.exe"
   },
 
   "solidworks": {

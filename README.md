@@ -90,7 +90,7 @@ python examples\01_hello_aedt.py
 | `pyaedt` | Maxwell / AEDT 自动化 | AEDT 2024 R2 |
 | `ansys-mechanical-core` | 结构仿真自动化 | Mechanical 2025 R2 |
 | `ansys-mapdl-core` | 求解器级自动化 | MAPDL 2025 R2 |
-| `ansys-motorcad-core` | 电机设计/热分析自动化 | Motor-CAD 2023.1 |
+| `ansys-motorcad-core` | 电机设计/热分析自动化 | Motor-CAD 2025.1 |
 | `ansys-optislang-core` | 优化流程编排 | optiSLang 2025 R2 |
 | `pywin32` | COM 调用 | SolidWorks 2026 |
 | `pandas` `numpy` `scipy` `matplotlib` `openpyxl` | 数据处理与出报告 | — |
@@ -106,7 +106,7 @@ python examples\01_hello_aedt.py
 |---|---|---|
 | Ansys Electronics Desktop | 2024 R2 | `D:\Program Files\AnsysEM\v242\Win64\ansysedt.exe` |
 | ANSYS 全套 | 2025 R2 | `D:\ANSYS Inc\v252` |
-| Motor-CAD | 2023.1.1 | `D:\Ansys_Motor-CAD\2023_1_1` |
+| Motor-CAD | 2025.1.1 | `D:\Ansys_Motor-CAD\2025_1_1` |
 | SolidWorks | 2026 SP0 | `D:\Program Files\SOLIDWORKS Corp\SOLIDWORKS` |
 | 授权服务 | FlexLM | `1055@localhost`（本机，500 席，并发无忧） |
 

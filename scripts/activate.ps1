@@ -19,7 +19,7 @@ $env:ANSYSEM_ROOT242 = 'D:\Program Files\AnsysEM\v242\Win64'
 $env:AWP_ROOT252     = 'D:\ANSYS Inc\v252'
 $env:ANSYSLMD_LICENSE_FILE = '1055@localhost'
 # Motor-CAD
-$env:MOTORCAD_ROOT   = 'D:\Ansys_Motor-CAD\2023_1_1'
+$env:MOTORCAD_ROOT   = 'D:\Ansys_Motor-CAD\2025_1_1'
 
 # ---------- 2. 控制台与 Python 编码（避免中文乱码） ----------
 $env:PYTHONUTF8       = '1'
@@ -46,7 +46,7 @@ if (-not (Test-Path (Join-Path $Venv 'Scripts\Activate.ps1'))) {
 # ---------- 6. 附加工具进 PATH ----------
 $extraPaths = @(
     (Join-Path $ItemRoot 'tools\uv'),
-    'D:\Ansys_Motor-CAD\2023_1_1\licensingclient\winx64'   # lmutil，用于查授权
+    'D:\Ansys_Motor-CAD\2025_1_1\licensingclient\winx64'   # lmutil，用于查授权
 )
 foreach ($p in $extraPaths) {
     if (Test-Path $p) { $env:Path = "$p;$env:Path" }
@@ -59,7 +59,7 @@ Write-Host "  ==============================================" -ForegroundColor C
 Write-Host "   Python  : $(& python --version 2>&1)" -ForegroundColor Green
 Write-Host "   AEDT    : 2024 R2  (Maxwell)" -ForegroundColor Green
 Write-Host "   ANSYS   : 2025 R2  (Mechanical / MAPDL / optiSLang)" -ForegroundColor Green
-Write-Host "   MotorCAD: 2023.1.1" -ForegroundColor Green
+Write-Host "   MotorCAD: 2025.1.1" -ForegroundColor Green
 Write-Host "   SolidWks: 2026 SP0" -ForegroundColor Green
 Write-Host ""
 Write-Host "   自检    : python scripts\check_env.py" -ForegroundColor Yellow
