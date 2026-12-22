@@ -102,9 +102,17 @@ MaxCir2                      Circuit         -           -
 ## 验收（自己打勾）
 
 - [x] GitHub 仓库建好，首次 commit 已 push
-- [ ] `01_designs.py` 能跑通，输出 7 行对齐的表
+- [x] `01_designs.py` 能跑通，输出 7 行对齐的表
 - [ ] 能不看资料说出：变量 / 列表 / 字典 / for / f-string 各是什么
-- [ ] 把代码 commit + push 到仓库
+- [x] 把代码 commit + push 到仓库
+
+## 已踩过的坑（经验）
+
+**中文表格对齐** — 三个因素缺一不可，排查时按顺序查：
+
+1. **宽度模型**：`f-string` 按字符数算，中文 1 字符占 2 列，要用 `unicodedata.east_asian_width` 算显示宽度（`dw()`）。
+2. **字体**：必须用中文等宽字体（如 Sarasa Mono SC）。PyCharm 有**两套**字体设置：`Editor → Font` 是代码区，`Editor → Color Scheme → Console Font` 才是 Run 窗口；底部 Terminal 又单独一套（`Tools → Terminal` → Use console font）。
+3. **字号要选偶数**：Sarasa 的 advance 是 500/1000 per em——字号 13 时 ASCII = 6.5 px 被取整成 7 px，中文 13 px 不再是它的两倍，整行会逐渐偏移；**12 号正好 6 px / 12 px**，严格 2:1。（12/14/16 都行，奇数会偏）
 
 ## 常见卡点
 
