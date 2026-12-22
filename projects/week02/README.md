@@ -101,7 +101,7 @@ MaxCir2                      Circuit         -           -
 
 ## 验收（自己打勾）
 
-- [ ] GitHub 仓库建好，首次 commit 已 push
+- [x] GitHub 仓库建好，首次 commit 已 push
 - [ ] `01_designs.py` 能跑通，输出 7 行对齐的表
 - [ ] 能不看资料说出：变量 / 列表 / 字典 / for / f-string 各是什么
 - [ ] 把代码 commit + push 到仓库

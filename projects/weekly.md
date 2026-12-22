@@ -41,7 +41,8 @@
   - 除上述环境搭建外，重装motorcad，从2023版变为2025，以解2023版许可证与ansys2025许可证破解服务器冲突的问题，目前测试能正常运行
   - 下载梯子，以解决GitHub打开过慢的问题
   - 搭建好了GitHub仓库
-  - 
+  - 读 `F:\Resources\04_MotorCAD_Docs\Automation.pdf` 前 10 页，知道脚本能干什么
+  - 写好了第一个脚本F:\ITEM\projects\week02\01_designs.py
 - 卡在哪里：
   -
 - 下周第一件事（具体到能直接动手）：
